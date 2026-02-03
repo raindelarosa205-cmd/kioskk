@@ -1,0 +1,49 @@
+{
+  "events": [
+    {
+      "id": 1,
+      "title": "Tamaraw Tech Fair 2026",
+      "date": "February 14, 2026",
+      "time": "8:00 AM - 5:00 PM",
+      "location": "Gym Area",
+      "description": "Annual tech fair showcasing student projects and innovations.",
+      "category": "Academic"
+    },
+    {
+      "id": 2,
+      "title": "Campus Sports Day",
+      "date": "February 20, 2026",
+      "time": "7:00 AM - 6:00 PM",
+      "location": "Sports Field",
+      "description": "Inter-departmental sports competition open to all students.",
+      "category": "Sports"
+    },
+    {
+      "id": 3,
+      "title": "Dean's Night 2026",
+      "date": "March 1, 2026",
+      "time": "6:00 PM - 10:00 PM",
+      "location": "Auditorium",
+      "description": "Annual celebration honoring academic excellence and achievements.",
+      "category": "Social"
+    },
+    {
+      "id": 4,
+      "title": "Freshmen Orientation",
+      "date": "March 10, 2026",
+      "time": "8:00 AM - 4:00 PM",
+      "location": "CL3 and Gym",
+      "description": "Welcome program for incoming first year students.",
+      "category": "Academic"
+    },
+    {
+      "id": 5,
+      "title": "Career Fair",
+      "date": "March 18, 2026",
+      "time": "9:00 AM - 3:00 PM",
+      "location": "Lobby Area",
+      "description": "Meet industry professionals and explore career opportunities.",
+      "category": "Career"
+    }
+  ]
+}

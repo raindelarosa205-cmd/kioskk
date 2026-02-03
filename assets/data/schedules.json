@@ -1,0 +1,70 @@
+{
+  "schedules": [
+    {
+      "section": "BSIT 3-Y1-1",
+      "building": "Tamaraw Building",
+      "subjects": [
+        {
+          "subject": "NETW",
+          "day": "Monday",
+          "time": "8:00 AM - 10:00 AM",
+          "room": "CL3/508"
+        },
+        {
+          "subject": "IAAS",
+          "day": "Tuesday",
+          "time": "10:00 AM - 12:00 PM",
+          "room": "CL3/508"
+        },
+        {
+          "subject": "ITCP",
+          "day": "Wednesday",
+          "time": "7:00 AM - 10:00 AM",
+          "room": "502"
+        },
+        {
+          "subject": "HCIN",
+          "day": "Wednesday",
+          "time": "10:20 AM - 1:20 PM",
+          "room": "402"
+        },
+        {
+          "subject": "SIA",
+          "day": "Thursday",
+          "time": "8:00 AM - 1:20 PM",
+          "room": "502/CL3"
+        },
+        {
+          "subject": "IPTC",
+          "day": "Friday",
+          "time": "8:00 AM - 1:20 PM",
+          "room": "502/CL2"
+        }
+      ]
+    },
+    {
+      "section": "BSIT 2-Y1-2",
+      "building": "Tamaraw Building",
+      "subjects": [
+        {
+          "subject": "Programming 2",
+          "day": "Monday",
+          "time": "1:00 PM - 3:00 PM",
+          "room": "CL2"
+        },
+        {
+          "subject": "Discrete Mathematics",
+          "day": "Tuesday",
+          "time": "9:00 AM - 11:00 AM",
+          "room": "CL1"
+        },
+        {
+          "subject": "Data Communication",
+          "day": "Wednesday",
+          "time": "2:00 PM - 4:00 PM",
+          "room": "CL3"
+        }
+      ]
+    }
+  ]
+}

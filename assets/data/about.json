@@ -1,0 +1,23 @@
+{
+  "school": {
+    "name": "Philippine University",
+    "vision": "To be a globally recognized institution of higher learning, committed to academic excellence, innovation, and social responsibility.",
+    "mission": "To provide quality education that develops competent professionals who contribute to national development and global advancement through research, extension, and industry partnerships.",
+    "buildings": [
+      {
+        "name": "Tamaraw Building",
+        "dean": "Dr. Maria Santos",
+        "departments": [
+          "College of Computer Studies",
+          "College of Information Technology"
+        ],
+        "description": "Home to the technology programs, equipped with modern computer laboratories and innovation hubs."
+      }
+    ],
+    "contact": {
+      "phone": "+63 2 1234 5678",
+      "email": "info@pu.edu.ph",
+      "website": "www.pu.edu.ph"
+    }
+  }
+}
